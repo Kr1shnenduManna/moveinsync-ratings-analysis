@@ -1,4 +1,21 @@
 text,rating,thumbs,version,date,replyContent,repliedAt,appVersion,month,themes
+Accuracy is low,4,0,12.12.3,2026-12-25 07:11:35,,,12.12.3,2026-12,"['Contentless (short, no specific issue)']"
+super convinent.,5,0,12.25.0,2026-12-24 16:07:25,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+wrost experience,1,0,12.26.0,2026-12-24 11:27:55,,,12.26.0,2026-12,"['Contentless (short, no specific issue)']"
+The new feature to hide otp and show only for few seconds is very annoying. They should leave the seat belt check responsibility to the driver and not annoy users by hiding Otp. I am not able to access otp in car because of basement network issues and I am not able to keep it open when I have network because of timeout.,1,0,12.25.0,2026-12-24 01:27:58,,,12.25.0,2026-12,"['Booking / roster / cancel', 'Login / OTP / session', 'UX friction / forced prompts']"
+"I like ts, low-key useful for work ngl",5,0,12.25.0,2026-12-23 23:52:21,,,12.25.0,2026-12,"['Other (specific, untagged)']"
+notification tone need to be changed for this app only,5,0,12.25.0,2026-12-23 19:57:05,,,12.25.0,2026-12,['Notifications']
+perfect,5,0,12.25.0,2026-12-23 18:42:29,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+everything good,5,0,12.25.0,2026-12-23 15:37:23,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+best,5,0,12.25.0,2026-12-23 05:14:14,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+Noice.,5,0,12.25.0,2026-12-23 00:05:07,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+nicee service,5,0,12.25.0,2026-12-22 22:45:20,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+"mili Bhagat wala app hai today my cab was late, even though cab has dropped yet it's not updated in app so I can't raise any complaint against cab assignment 🤨😏",1,0,12.25.0,2026-12-22 00:51:23,,,12.25.0,2026-12,"['Support unreachable', 'Cab late / not assigned / no-show']"
+Nice. just need some improvement in pickup timing indicator. it should be easily available. thats the most important thing.,5,0,12.25.0,2026-12-21 22:44:49,,,12.25.0,2026-12,"['Other (specific, untagged)']"
+good,5,0,12.25.0,2026-12-21 15:21:57,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+horrible app and customer service very bad interface and super non-intutive,1,0,12.25.0,2026-12-21 13:14:29,,,12.25.0,2026-12,"['Other (specific, untagged)']"
+excellent,5,0,12.25.0,2026-12-21 11:36:00,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
+very bad,1,0,12.25.0,2026-12-21 02:15:23,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
 very easy and usefull,5,0,12.24.0,2026-12-20 10:42:12,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
 showing inaccurate location,1,0,12.24.0,2026-12-19 15:29:03,,,12.24.0,2026-12,['Tracking / ETA / location']
 excellent!,5,0,12.25.0,2026-12-19 05:23:41,,,12.25.0,2026-12,"['Contentless (short, no specific issue)']"
@@ -41,7 +58,6 @@ Good,5,0,unknown,2026-12-08 19:36:31,,,,2026-12,"['Contentless (short, no specif
 worst,1,0,12.24.0,2026-12-08 06:05:27,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
 good,4,0,12.24.0,2026-12-08 05:47:21,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
 nice app for office cab,5,0,12.24.0,2026-12-08 01:38:28,,,12.24.0,2026-12,"['Other (specific, untagged)']"
-horrible app and customer service numbers terms to do marketing,1,0,12.24.0,2026-12-08 00:51:10,,,12.24.0,2026-12,"['Other (specific, untagged)']"
 good app,5,0,12.24.0,2026-12-07 18:52:41,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
 easy to use,5,0,12.24.0,2026-12-07 17:51:04,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
 Love the new UI,5,0,unknown,2026-12-07 16:44:17,,,,2026-12,['UX friction / forced prompts']
@@ -64,7 +80,7 @@ super application for daily commute and to avoid unnecessary no-show cancellatio
 "I want to at what time i have canceled the booking, my company is charging even though i cancel few days before the ride and i have no proof.",1,0,12.24.0,2026-12-02 14:00:50,,,12.24.0,2026-12,['Booking / roster / cancel']
 nice,5,0,12.24.0,2026-12-02 12:05:04,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
 Great app,5,0,12.24.0,2026-12-02 08:01:35,,,12.24.0,2026-12,"['Contentless (short, no specific issue)']"
-for an app with a million+ downloads it runs slower than a game made by a solo developer running on user donations with servers heated up. in fact I think move-in sync might be more unresponsive and slow than Zombies in plants vs zombies attacked by a snow pea with an iceberg lettuce spammed every 15 seconds.,1,1,12.24.0,2026-12-02 05:29:51,,,12.24.0,2026-12,['Crash / slow / app down']
+for an app with a million+ downloads it runs slower than a game made by a solo developer running on user donations with servers heated up. in fact I think move-in sync might be more unresponsive and slow than Zombies in plants vs zombies attacked by a snow pea with an iceberg lettuce spammed every 15 seconds.,1,2,12.24.0,2026-12-02 05:29:51,,,12.24.0,2026-12,['Crash / slow / app down']
 told everytime not a user & automatically cancelled all ride,1,0,12.24.0,2026-12-02 05:00:04,,,12.24.0,2026-12,['Booking / roster / cancel']
 "dont receive otp neither on phone, whatspp or email",1,0,12.21.0,2026-12-02 03:49:35,,,12.21.0,2026-12,['Login / OTP / session']
 "recently, the app is pick up location incorrectly.",3,0,12.24.0,2026-12-02 02:08:04,,,12.24.0,2026-12,['Tracking / ETA / location']
@@ -344,7 +360,6 @@ WORST WORST WORST SERVICE,1,1,12.20.0,2026-10-15 11:47:01,,,12.20.0,2026-10,"['C
 Good service,5,0,12.20.0,2026-10-15 07:11:15,,,12.20.0,2026-10,"['Contentless (short, no specific issue)']"
 worst drivers,1,0,unknown,2026-10-14 23:52:48,,,,2026-10,"['Contentless (short, no specific issue)']"
 good,5,0,12.19.0,2026-10-14 23:38:10,,,12.19.0,2026-10,"['Contentless (short, no specific issue)']"
-too many a times asks for confirmation after once form filled then too 😂,3,0,12.20.0,2026-10-14 23:37:09,,,12.20.0,2026-10,['UX friction / forced prompts']
 amazing 😍😍😍,5,0,12.19.0,2026-10-14 22:23:36,,,12.19.0,2026-10,"['Contentless (short, no specific issue)']"
 Excellent 👍🏻,5,1,12.20.0,2026-10-14 15:17:25,,,12.20.0,2026-10,"['Contentless (short, no specific issue)']"
 Very good app,5,0,unknown,2026-10-14 10:31:08,,,,2026-10,"['Contentless (short, no specific issue)']"
@@ -395,7 +410,7 @@ useful,5,0,12.19.0,2026-10-08 11:21:16,,,12.19.0,2026-10,"['Contentless (short, 
 its update made it worse,1,0,12.19.0,2026-10-08 10:16:43,,,12.19.0,2026-10,"['Other (specific, untagged)']"
 everything is quite good,5,0,12.20.0,2026-10-08 09:49:34,,,12.20.0,2026-10,"['Contentless (short, no specific issue)']"
 ETA calculator very bad. not sure on what basis its done. google maps always shows 3x the time shown in moveinsync app. tnis app just acts as a booking tool and no use of showing car location and eta.,1,0,12.19.0,2026-10-08 07:31:35,,,12.19.0,2026-10,"['Booking / roster / cancel', 'Tracking / ETA / location']"
-dislike the new update. Bring the old version back. It was simple and minimalist.,1,1,12.19.0,2026-10-08 05:31:44,,,12.19.0,2026-10,['UX friction / forced prompts']
+dislike the new update. Bring the old version back. It was simple and minimalist.,1,2,12.19.0,2026-10-08 05:31:44,,,12.19.0,2026-10,['UX friction / forced prompts']
 Good 👍,5,1,12.19.0,2026-10-08 00:45:54,,,12.19.0,2026-10,"['Contentless (short, no specific issue)']"
 it's a great app for the night shift employees,5,0,12.19.0,2026-10-08 00:28:36,,,12.19.0,2026-10,"['Other (specific, untagged)']"
 your new update is a threat to person with medical condition. it just books you without informing if he's on waitlist or not. so annoying,1,0,12.19.0,2026-10-08 00:16:58,,,12.19.0,2026-10,"['Booking / roster / cancel', 'Cab late / not assigned / no-show', 'UX friction / forced prompts']"
@@ -2677,39 +2692,3 @@ Maximum feature n details consider during travelling here in this app.,5,0,12.8.
 not bad,4,0,12.8.2,2025-12-29 13:06:04,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
 good,5,0,12.8.2,2025-12-29 12:31:44,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
 very good,5,0,12.8.2,2025-12-29 00:52:46,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-excellent app,5,0,12.8.2,2025-12-27 04:50:49,Happy to know you liked it. Thanks for the feedback!,2025-12-28 15:48:53,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-I have never seen such a terrible app in my life.,1,0,12.8.2,2025-12-26 20:42:32,,,12.8.2,2025-12,"['Other (specific, untagged)']"
-good,5,0,12.8.2,2025-12-26 16:12:27,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-👍👍👍,5,0,unknown,2025-12-26 11:32:22,,,,2025-12,"['Contentless (short, no specific issue)']"
-bad,1,0,12.8.2,2025-12-26 09:56:47,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-good,5,0,12.7.2,2025-12-26 02:27:11,,,12.7.2,2025-12,"['Contentless (short, no specific issue)']"
-very user friendly interface,5,0,12.4,2025-12-26 00:04:29,,,12.4,2025-12,['UX friction / forced prompts']
-Hard to deal with,3,0,unknown,2025-12-25 22:10:06,"Hi, we're sorry to hear that and we would love to take a look at the issue.
-Please reach out to us at app@moveinsync.com from your work email address, specifying the issue. We'll take ahead from there!",2025-12-28 16:05:56,,2025-12,"['Contentless (short, no specific issue)']"
-awesome,5,0,12.8.2,2025-12-25 14:31:32,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-great app,5,0,12.8.2,2025-12-24 22:55:37,Thanks for taking the time to share this!,2025-12-28 16:04:20,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-good,5,0,12.8.2,2025-12-24 11:42:18,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-very easy accessible,5,0,12.8.2,2025-12-24 00:06:05,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-good,4,0,12.8.2,2025-12-23 23:48:10,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-amazing and easy user interface,5,0,12.8.2,2025-12-23 23:27:03,,,12.8.2,2025-12,"['Other (specific, untagged)']"
-Employee in hexaware and getting cab facility from company so here I will definitely suggest all that cabs are on the top notch level and the drivers are beast 💪 in riding the car .... having the best of the best experience in driving so I recommend all to take the services because the cabs are full moded ....with ultimate services,5,1,12.8.2,2025-12-23 21:38:51,"Hi Jayprakash, thanks for taking the time to share this, we appreciate your feedback!",2025-12-28 16:08:50,12.8.2,2025-12,"['Other (specific, untagged)']"
-it's good,5,0,12.8.2,2025-12-23 18:40:40,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-Easy To Use UI,4,0,12.8.2,2025-12-23 18:24:31,,,12.8.2,2025-12,['UX friction / forced prompts']
-bad experience,1,0,12.8.2,2025-12-23 10:00:53,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-Nice Aplication,5,0,12.8.2,2025-12-23 09:47:33,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-worst app I have ever used,1,0,12.7.2,2025-12-23 09:04:06,,,12.7.2,2025-12,"['Other (specific, untagged)']"
-unable cancell the cab as it's sis not open and showing applicable did not download from play store while I downloaded this app from play store bonly,1,0,12.8.2,2025-12-23 01:24:32,,,12.8.2,2025-12,['Booking / roster / cancel']
-"Most frustrating aspect of this app is, when cab is waiting for you and you are in hurry, you will be logged out with no access to cab number/otp/call option to helpdesk etc. We do get regular SMS but what if we have to contact driver/help desk?? This is possible once when we can access the app!!! App team should be mindful about the frequency of logouts. I use multiple workplace apps like smartq, pluxee etc but non have this issue of suprise logouts that too when you are in hurry!!",2,6,12.8.2,2025-12-23 00:39:59,,,12.8.2,2025-12,"['Login / OTP / session', 'Support unreachable', 'Cab late / not assigned / no-show', 'Notifications']"
-FMG people don't know how to make an assignment according to stops,2,0,12.8.2,2025-12-22 23:48:33,,,12.8.2,2025-12,"['Other (specific, untagged)']"
-it was good,5,0,12.8.2,2025-12-22 19:08:07,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-too many glitches and it's not useful app not at all opening,1,0,12.8.2,2025-12-22 15:37:15,,,12.8.2,2025-12,"['Crash / slow / app down', 'UX friction / forced prompts']"
-time saving,5,0,12.8.2,2025-12-22 14:48:32,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-great,5,0,12.8.2,2025-12-22 13:45:59,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-"iam keeping it 3 because I wanted to you to see my review it's 5 star app but I need on feature dhoul be add to this app, please add chat icon in this app so if we have road closures or network issues drivers unable reach us via phone call, that time we will drop a mesg in telugu or English to the driver it would be better thank you",3,0,unknown,2025-12-22 12:08:16,,,,2025-12,"['Other (specific, untagged)']"
-Good job,5,0,12.8.2,2025-12-22 09:46:14,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-All good,5,0,12.8.2,2025-12-22 09:32:21,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-good app,5,0,12.8.2,2025-12-22 06:20:57,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-I use it for my office transport very useful,5,1,12.8.2,2025-12-22 03:06:13,,,12.8.2,2025-12,"['Other (specific, untagged)']"
-decent app,3,0,12.7.2,2025-12-21 22:46:15,,,12.7.2,2025-12,"['Contentless (short, no specific issue)']"
-Good Service,5,0,12.8.2,2025-12-21 16:00:15,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
-good,5,0,12.8.2,2025-12-21 15:49:35,,,12.8.2,2025-12,"['Contentless (short, no specific issue)']"
